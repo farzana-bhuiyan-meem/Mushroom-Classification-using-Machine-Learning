@@ -14,7 +14,7 @@ This project aims to build a machine learning model that predicts whether a mush
 
 ## 📊 Dataset Overview
 
-- **Source**: UCI Mushroom Dataset (modified with semicolon `;` separator)
+- **Source**: Mushroom Dataset (modified with semicolon `;` separator)
 - **Target variable**: `class` (edible = `e`, poisonous = `p`)
 - **Features**: 22 categorical attributes like cap-shape, odor, gill-size, stalk-color, spore-print-color, etc.
 
